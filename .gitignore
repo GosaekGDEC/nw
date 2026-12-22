@@ -1,0 +1,6 @@
+.godot/
+.shots/
+game/source/build/
+docs/generated/
+__pycache__/
+*.log
